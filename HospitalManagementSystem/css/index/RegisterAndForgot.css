@@ -1,0 +1,567 @@
+﻿:root {
+    --primary-blue: #1f5fbf;
+    --primary-blue-dark: #124a99;
+    --ink: #16233d;
+    --muted: #6b7686;
+    --card-radius: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--ink);
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+    background: #ffffff;
+    height: 78px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 10;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    background: var(--primary-blue);
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    transform: rotate(0deg);
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-title {
+    font-weight: 800;
+    font-size: 1.15rem;
+    letter-spacing: 0.5px;
+    color: var(--ink);
+}
+
+.brand-sub {
+    font-size: 0.68rem;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.support-icon {
+    font-size: 1.6rem;
+    color: var(--primary-blue);
+}
+
+.support-text {
+    font-size: 0.85rem;
+    color: var(--ink);
+    line-height: 1.3;
+}
+
+/* ---------- Hero section ---------- */
+.hero {
+    position: relative;
+    min-height: calc(100vh - 78px - 46px);
+    overflow: hidden;
+    padding: 60px 4vw;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('../img/hospital-bg.png');
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, rgba(10, 35, 75, 0.88) 0%, rgba(10, 35, 75, 0.78) 30%, rgba(10, 35, 75, 0.35) 52%, rgba(10, 35, 75, 0.05) 62%, rgba(10, 35, 75, 0) 70%);
+    z-index: 1;
+}
+
+.hero .container-fluid,
+.hero .row {
+    position: relative;
+    z-index: 2;
+}
+
+/* ---------- Info panel (left) ---------- */
+.info-panel {
+    color: #fff;
+    padding: 20px 20px 20px 10px;
+    max-width: 560px;
+}
+
+.info-title {
+    font-weight: 800;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.info-divider {
+    width: 60px;
+    height: 4px;
+    background: #ffffff;
+    border-radius: 4px;
+    margin-bottom: 22px;
+    opacity: 0.85;
+}
+
+.info-tagline {
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin-bottom: 34px;
+    color: #e7edf7;
+}
+
+.feature-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+.feature-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+/* ---------- Login card (right) ---------- */
+.login-card {
+    background: #ffffff;
+    border-radius: var(--card-radius);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.28);
+    padding: 40px 40px 32px;
+    width: 100%;
+    max-width: 470px;
+    margin: 20px 0;
+}
+
+.login-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--primary-blue);
+    color: #fff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+}
+
+.login-title {
+    font-weight: 700;
+    font-size: 1.6rem;
+    margin-bottom: 2px;
+}
+
+.login-subtitle {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 0;
+}
+
+.input-group-custom {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9aa4b2;
+    font-size: 1rem;
+    z-index: 3;
+}
+
+.custom-input {
+    padding: 12px 44px 12px 46px;
+    border: 1px solid #e1e5ec;
+    border-radius: 10px;
+    background: #f9fafc;
+    font-size: 0.95rem;
+}
+
+    .custom-input:focus {
+        border-color: var(--primary-blue);
+        box-shadow: 0 0 0 0.2rem rgba(31, 95, 191, 0.15);
+        background: #fff;
+    }
+
+.toggle-password {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9aa4b2;
+    cursor: pointer;
+    z-index: 3;
+}
+
+.forgot-link {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+    .forgot-link:hover {
+        text-decoration: underline;
+    }
+
+.btn-login {
+    background: var(--primary-blue);
+    color: #fff;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+    .btn-login:hover {
+        background: var(--primary-blue-dark);
+        color: #fff;
+        transform: translateY(-1px);
+    }
+
+.divider-or {
+    position: relative;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+    .divider-or::before,
+    .divider-or::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 42%;
+        height: 1px;
+        background: #e5e8ee;
+    }
+
+    .divider-or::before {
+        left: 0;
+    }
+
+    .divider-or::after {
+        right: 0;
+    }
+
+.role-btn {
+    border: 1px solid #e5e8ee;
+    border-radius: 12px;
+    background: #fbfcfe;
+    padding: 12px 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+    line-height: 1.2;
+}
+
+    .role-btn:hover {
+        border-color: var(--primary-blue);
+        background: #eef4ff;
+        transform: translateY(-2px);
+    }
+
+.role-icon {
+    font-size: 1.3rem;
+}
+
+.register-text {
+    color: var(--muted);
+}
+
+.register-link {
+    color: var(--primary-blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .register-link:hover {
+        text-decoration: underline;
+    }
+
+/* ---------- Footer ---------- */
+.footer {
+    background: #0e2a52;
+    color: #cfd9ec;
+    font-size: 0.85rem;
+    padding: 14px 10px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991.98px) {
+    .info-panel {
+        display: none;
+    }
+
+    .hero {
+        padding: 40px 5vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-overlay {
+        background: rgba(10, 35, 75, 0.55);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .login-card {
+        padding: 30px 22px 26px;
+    }
+
+    .info-title {
+        font-size: 2rem;
+    }
+}
+
+/* ================= Additions: Register & Forgot Password pages ================= */
+
+/* Wider card for register (two-column form) */
+.login-card.register-card {
+    max-width: 640px;
+}
+
+/* Select styled like inputs */
+.custom-select {
+    padding: 12px 44px 12px 46px;
+    border: 1px solid #e1e5ec;
+    border-radius: 10px;
+    background-color: #f9fafc;
+    font-size: 0.95rem;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+    .custom-select:focus {
+        border-color: var(--primary-blue);
+        box-shadow: 0 0 0 0.2rem rgba(31, 95, 191, 0.15);
+        background-color: #fff;
+    }
+
+.select-caret {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9aa4b2;
+    z-index: 3;
+    pointer-events: none;
+}
+
+/* Password strength meter */
+.strength-meter {
+    display: flex;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+.strength-bar {
+    height: 5px;
+    flex: 1;
+    border-radius: 4px;
+    background: #e5e8ee;
+    transition: background 0.2s ease;
+}
+
+.strength-label {
+    font-size: 0.74rem;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* Field hint / error text */
+.field-hint {
+    font-size: 0.74rem;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.field-error {
+    font-size: 0.76rem;
+    color: #d9534f;
+    margin-top: 5px;
+    display: none;
+}
+
+.is-invalid ~ .field-error,
+.was-validated .field-error.show {
+    display: block;
+}
+
+/* Terms checkbox row */
+.terms-row {
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+    .terms-row a {
+        color: var(--primary-blue);
+        font-weight: 500;
+    }
+
+        .terms-row a:hover {
+            text-decoration: underline;
+        }
+
+/* Steps indicator (forgot password) */
+.step-track {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 26px;
+}
+
+.step-dot {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #eef2f8;
+    color: #9aa4b2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+    .step-dot.active {
+        background: var(--primary-blue);
+        color: #fff;
+    }
+
+    .step-dot.done {
+        background: #1e8f5c;
+        color: #fff;
+    }
+
+.step-line {
+    width: 34px;
+    height: 2px;
+    background: #eef2f8;
+}
+
+    .step-line.done {
+        background: #1e8f5c;
+    }
+
+/* Icon circle for forgot-password / success states */
+.icon-circle-lg {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    background: #eaf1fc;
+    color: var(--primary-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 18px;
+}
+
+    .icon-circle-lg.success {
+        background: #e2f6ea;
+        color: #1e8f5c;
+    }
+
+/* OTP inputs (used on forgot-password verify step) */
+.otp-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.otp-input {
+    width: 52px;
+    height: 56px;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border: 1px solid #e1e5ec;
+    border-radius: 10px;
+    background: #f9fafc;
+}
+
+    .otp-input:focus {
+        border-color: var(--primary-blue);
+        box-shadow: 0 0 0 0.2rem rgba(31, 95, 191, 0.15);
+        background: #fff;
+        outline: none;
+    }
+
+/* Auth switch links row on login card footer */
+.auth-switch {
+    color: var(--muted);
+}
+
+/* Fade transition between forgot-password steps */
+.step-panel {
+    display: none;
+}
+
+    .step-panel.active {
+        display: block;
+    }
+
+/* Back link with icon */
+.back-link {
+    color: var(--primary-blue);
+    font-weight: 600;
+    font-size: 0.88rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+    .back-link:hover {
+        text-decoration: underline;
+    }
+
+@media (max-width: 575.98px) {
+    .otp-input {
+        width: 42px;
+        height: 48px;
+        font-size: 1.1rem;
+    }
+}

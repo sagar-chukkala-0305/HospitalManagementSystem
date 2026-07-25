@@ -1,0 +1,554 @@
+﻿:root {
+    --ink: #1c2536;
+    --muted: #7b8494;
+    --bg: #f3f5f9;
+    --card-radius: 14px;
+    --sidebar-width: 250px;
+}
+
+[data-theme="patient"] {
+    --primary: #e2790f;
+    --primary-dark: #bd650c;
+    --tint: #fdf0e2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    margin: 0;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ---------- Content ---------- */
+.content {
+    padding: 26px 30px 40px;
+    flex: 1;
+}
+
+.page-title {
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 2px;
+}
+
+.breadcrumb-custom {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+    .breadcrumb-custom span {
+        color: var(--primary);
+        font-weight: 500;
+    }
+
+/* ---------- Cards ---------- */
+.card-custom {
+    background: #fff;
+    border-radius: var(--card-radius);
+    box-shadow: 0 3px 14px rgba(20,30,60,0.06);
+    padding: 20px;
+    height: 100%;
+}
+
+.card-title-custom {
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 14px;
+}
+
+/* Stat card */
+.stat-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.stat-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--tint);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.stat-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.stat-sub {
+    font-size: 0.75rem;
+    color: #28a745;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+    .stat-sub.neutral {
+        color: var(--muted);
+    }
+
+/* Tables */
+.table-custom {
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+    .table-custom thead th {
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        border-bottom: 1px solid #eef0f4;
+        padding-bottom: 10px;
+    }
+
+    .table-custom tbody td {
+        padding: 12px 8px;
+        vertical-align: middle;
+        border-bottom: 1px solid #f2f3f7;
+    }
+
+.badge-status {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.badge-upcoming {
+    background: #fff3cd;
+    color: #b8860b;
+}
+
+.badge-completed {
+    background: #d9f2e3;
+    color: #1e8f5c;
+}
+
+.badge-confirmed {
+    background: #d9f2e3;
+    color: #1e8f5c;
+}
+
+.badge-pending {
+    background: #fde3e0;
+    color: #d9534f;
+}
+
+.badge-normal {
+    background: #d9f2e3;
+    color: #1e8f5c;
+}
+
+/* Person cell */
+.person-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+    .person-cell img {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+.person-name {
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.person-sub {
+    font-size: 0.75rem;
+    color: var(--muted);
+}
+
+/* Upcoming appointment card */
+.appt-date-box {
+    width: 56px;
+    height: 56px;
+    background: var(--primary);
+    color: #fff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+    .appt-date-box .day {
+        font-size: 1.15rem;
+        line-height: 1;
+    }
+
+    .appt-date-box .month {
+        font-size: 0.62rem;
+        letter-spacing: 0.5px;
+    }
+
+.btn-theme {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    padding: 7px 16px;
+    border-radius: 8px;
+    transition: background 0.15s ease;
+}
+
+    .btn-theme:hover {
+        background: var(--primary-dark);
+        color: #fff;
+    }
+
+/* View all link */
+.view-all-link {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+/* Calendar widget */
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+.calendar-table {
+    width: 100%;
+    text-align: center;
+    border-collapse: separate;
+    border-spacing: 4px;
+    font-size: 0.78rem;
+}
+
+    .calendar-table th {
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 0.7rem;
+        padding-bottom: 6px;
+    }
+
+    .calendar-table td {
+        padding: 7px 0;
+        border-radius: 8px;
+        color: var(--ink);
+    }
+
+        .calendar-table td.today {
+            background: var(--primary);
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .calendar-table td.empty {
+            color: transparent;
+        }
+
+/* Carousel dots (health tips) */
+.tip-dots {
+    display: flex;
+    gap: 6px;
+    margin-top: 14px;
+}
+
+    .tip-dots span {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #dfe3ea;
+    }
+
+        .tip-dots span.active {
+            background: var(--primary);
+            width: 18px;
+            border-radius: 4px;
+        }
+
+/* Doughnut legend */
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+/* Schedule list */
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f2f3f7;
+}
+
+    .schedule-item:last-child {
+        border-bottom: none;
+    }
+
+.schedule-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+    flex-shrink: 0;
+}
+
+.schedule-time {
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.schedule-label {
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+/* Health tip illustration box */
+.tip-illustration {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: var(--tint);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+/* Sidebar overlay for mobile */
+.sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 999;
+}
+
+    .sidebar-backdrop.show {
+        display: block;
+    }
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+
+        .sidebar.show {
+            transform: translateX(0);
+        }
+
+    .main-wrapper {
+        margin-left: 0;
+    }
+}
+
+
+
+
+
+.calendar-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+#calendarWidget {
+    width: 100%;
+}
+
+    /*-------------------------
+    Header
+--------------------------*/
+
+    #calendarWidget .fc-header-toolbar {
+        margin-bottom: 18px;
+    }
+
+    #calendarWidget .fc-toolbar-title {
+        font-weight: 700;
+        font-size: 1rem;
+        color: #17325d;
+    }
+
+    /*-------------------------
+    Buttons
+--------------------------*/
+
+    #calendarWidget .fc-button {
+        background: transparent !important;
+        border: none !important;
+        color: #7d8898 !important;
+        box-shadow: none !important;
+    }
+
+    #calendarWidget .fc-prev-button,
+    #calendarWidget .fc-next-button {
+        background: transparent !important;
+        border: none !important;
+        color: #6b7280 !important;
+        font-size: 10px !important;
+        box-shadow: none !important;
+        padding: 4px 8px;
+    }
+
+        #calendarWidget .fc-prev-button:hover,
+        #calendarWidget .fc-next-button:hover {
+            background: #f3f4f6 !important;
+            color: #2563eb !important;
+            border-radius: 8px;
+        }
+
+        #calendarWidget .fc-prev-button:focus,
+        #calendarWidget .fc-next-button:focus {
+            box-shadow: none !important;
+        }
+
+    /*-------------------------
+    Remove Borders
+--------------------------*/
+
+    #calendarWidget table,
+    #calendarWidget td,
+    #calendarWidget th,
+    #calendarWidget .fc-scrollgrid {
+        border: none !important;
+    }
+
+    /*-------------------------
+    Week Header
+--------------------------*/
+
+    #calendarWidget .fc-col-header-cell {
+        padding: 10px 0;
+    }
+
+    #calendarWidget .fc-col-header-cell-cushion {
+        color: #7d8898;
+        font-weight: 500;
+        font-size: 13px;
+        text-decoration: none;
+    }
+
+    /*-------------------------
+    Days
+--------------------------*/
+
+    #calendarWidget .fc-daygrid-day {
+        height: 52px;
+    }
+
+    #calendarWidget .fc-daygrid-day-number {
+        text-decoration: none;
+        color: #17325d;
+        font-size: 13px;
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+    }
+
+    /*-------------------------
+    Hover
+--------------------------*/
+
+    #calendarWidget .fc-daygrid-day:hover .fc-daygrid-day-number {
+        background: #eef5ff;
+    }
+
+    /*-------------------------
+    Today
+--------------------------*/
+
+    #calendarWidget .fc-day-today {
+        background: transparent !important;
+    }
+
+        #calendarWidget .fc-day-today .fc-daygrid-day-number {
+            border: 2px solid #2F80ED;
+            color: #2F80ED;
+        }
+
+    /*-------------------------
+    Selected Day
+--------------------------*/
+
+    #calendarWidget .fc-selected-day .fc-daygrid-day-number {
+        background: #2F80ED !important;
+        color: white !important;
+        border-radius: 12px;
+    }
+
+    /*-------------------------
+    Hide Event Area
+--------------------------*/
+
+    #calendarWidget .fc-daygrid-day-events {
+        display: none;
+    }
+
+    /*-------------------------
+    Remove Scrollbars
+--------------------------*/
+
+    #calendarWidget .fc-scroller {
+        overflow: hidden !important;
+    }
+
+    #calendarWidget .fc-scroller-liquid-absolute {
+        overflow: hidden !important;
+    }
+
+    /*-------------------------
+    Focus
+--------------------------*/
+
+    #calendarWidget .fc-button:focus {
+        box-shadow: none !important;
+    }

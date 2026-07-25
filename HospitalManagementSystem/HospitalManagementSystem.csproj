@@ -72,6 +72,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="AdminLogin.aspx" />
+    <Content Include="appointments\Appointments.aspx" />
     <Content Include="css\bootstrap-icons.min.css" />
     <Content Include="css\bootstrap.min.css" />
     <Content Include="css\css2.css" />
@@ -127,9 +128,7 @@
       <DependentUpon>Web.config</DependentUpon>
     </None>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="appointments\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <ProjectReference Include="..\HospitalManagementSystemAPI\HospitalManagementSystemBLL\HospitalManagementSystemBLL.csproj">
       <Project>{d76eb703-30f1-42ed-ac94-7c1c73dbe6ca}</Project>
